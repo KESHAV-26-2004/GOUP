@@ -6,13 +6,25 @@ A fast-paced 2D platformer built with <b>Python</b> and <b>Pygame</b> where play
 
 <p align="center">
 
+[![Play Online](https://img.shields.io/badge/Play_Online-GitHub_Pages-brightgreen?style=for-the-badge&logo=github)](https://keshav-26-2004.github.io/GoUp-Deploy/)
+[![Download Windows](https://img.shields.io/badge/Download-Windows_.exe-blue?style=for-the-badge&logo=windows)](https://github.com/KESHAV-26-2004/GoUp-Deploy/releases/latest/download/GO_UP.exe)
+[![Deploy Repo](https://img.shields.io/badge/Deploy_Repo-GoUp--Deploy-purple?style=for-the-badge&logo=github)](https://github.com/KESHAV-26-2004/GoUp-Deploy)
+
+</p>
+
+<p align="center">
+
 ![Python](https://img.shields.io/badge/Language-Python-blue)
 ![Python Version](https://img.shields.io/badge/Python-3.x-blue)
 ![Game Engine](https://img.shields.io/badge/Engine-Pygame-green)
 ![Type](https://img.shields.io/badge/Project-2D%20Platformer-orange)
-![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-PC%20%7C%20Web-lightgrey)
 
 </p>
+
+* 🌐 **Play in Browser:** [https://keshav-26-2004.github.io/GoUp-Deploy/](https://keshav-26-2004.github.io/GoUp-Deploy/)
+* 💾 **Download Windows `.exe`:** [GO_UP.exe (Latest Release)](https://github.com/KESHAV-26-2004/GoUp-Deploy/releases/latest/download/GO_UP.exe)
+* 🚀 **Deployment Repository:** [KESHAV-26-2004/GoUp-Deploy](https://github.com/KESHAV-26-2004/GoUp-Deploy)
 
 ---
 
@@ -176,15 +188,18 @@ Character movement animations include:
 # 📂 Project Structure
 
 ```
-go-up/
+GOUP/
 │
 ├── assets/             # Game assets
 │   ├── Background/
+│   ├── MainCharacters/
+│   ├── Menu/
 │   ├── Terrain/
+│   ├── Traps/
 │   └── images/
 │
 ├── demo/               # Demo media
-│   ├── game.png
+│   ├── gameplay.gif
 │   ├── menu.png
 │   ├── options.png
 │   └── video.mp4
@@ -210,7 +225,8 @@ pip install pygame
 Clone the repository:
 
 ```bash
-git clone https://github.com/KESHAV-26-2004/go-up.git
+git clone https://github.com/KESHAV-26-2004/GOUP.git
+cd GOUP
 ```
 
 Run the game:
@@ -238,12 +254,13 @@ This project demonstrates:
 
 # 👨‍💻 Author
 
-**Keshav**
-B.Tech CSE – Bennett University
-Game Developer | Software Developer
+**Keshav Verma**  
+B.Tech CSE – Bennett University  
+Game Developer | Full-Stack Developer  
 
-🔗 LinkedIn
-[https://www.linkedin.com/in/keshav262004](https://www.linkedin.com/in/keshav262004)
+🌐 Portfolio: [keshav-developer.vercel.app](https://keshav-developer.vercel.app/)  
+🔗 LinkedIn: [linkedin.com/in/keshav262004](https://www.linkedin.com/in/keshav262004)  
+💻 GitHub: [@KESHAV-26-2004](https://github.com/KESHAV-26-2004)
 
 ---
 

@@ -7,6 +7,7 @@ A fast-paced 2D platformer built with <b>Python</b> and <b>Pygame</b> where play
 <p align="center">
 
 [![Play Online](https://img.shields.io/badge/Play_Online-GitHub_Pages-brightgreen?style=for-the-badge&logo=github)](https://keshav-26-2004.github.io/GoUp-Deploy/)
+[![Case Study](https://img.shields.io/badge/Case_Study-Portfolio-0ea5e9?style=for-the-badge&logo=vercel)](https://keshav-developer.vercel.app/projects/go-up-game)
 [![Download Windows](https://img.shields.io/badge/Download-Windows_.exe-blue?style=for-the-badge&logo=windows)](https://github.com/KESHAV-26-2004/GoUp-Deploy/releases/latest/download/GO_UP.exe)
 [![Deploy Repo](https://img.shields.io/badge/Deploy_Repo-GoUp--Deploy-purple?style=for-the-badge&logo=github)](https://github.com/KESHAV-26-2004/GoUp-Deploy)
 
@@ -23,6 +24,7 @@ A fast-paced 2D platformer built with <b>Python</b> and <b>Pygame</b> where play
 </p>
 
 * 🌐 **Play in Browser:** [https://keshav-26-2004.github.io/GoUp-Deploy/](https://keshav-26-2004.github.io/GoUp-Deploy/)
+* 📖 **Technical Case Study:** [keshav-developer.vercel.app/projects/go-up-game](https://keshav-developer.vercel.app/projects/go-up-game)
 * 💾 **Download Windows `.exe`:** [GO_UP.exe (Latest Release)](https://github.com/KESHAV-26-2004/GoUp-Deploy/releases/latest/download/GO_UP.exe)
 * 🚀 **Deployment Repository:** [KESHAV-26-2004/GoUp-Deploy](https://github.com/KESHAV-26-2004/GoUp-Deploy)
 
